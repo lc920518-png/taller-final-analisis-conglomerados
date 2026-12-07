@@ -187,7 +187,7 @@ La dispersión permite explorar cómo se distribuyen conjuntamente los recursos 
 ## Punto 1. Selección de al menos cuatro indicadores
 
 | Indicador | Unidad | Pertinencia para el diagnóstico |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Pobreza multidimensional | \% | Aproxima la intensidad de las privaciones. |
 | Cobertura de acueducto | \% | Permite detectar brechas de infraestructura y acceso al agua. |
 | Desempleo | \% | Describe dificultades de inserción laboral. |
